@@ -47,7 +47,7 @@ Create `.streamlit/secrets.toml`:
 GEMINI_API_KEY = "your_key_here"
 ```
 
-**Option C — Paste in sidebar:**
+**Option C — Paste in sidebar:** (recommended)
 Enter it directly in the app's sidebar input.
 
 ### 3. Run the App
